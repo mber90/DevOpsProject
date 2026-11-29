@@ -1,1 +1,1 @@
-Projekt do nauki praktyki DevOps
+# First DevOps Project
