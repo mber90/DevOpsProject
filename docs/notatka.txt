@@ -1,0 +1,47 @@
+64  sudo apt update && sudo apt upgrade -y
+   65  sudo useradd -m -s /bin/bash developer1
+   66  sudo useradd -m -s /bin/bash developer2
+   67  sudo useradd -m -s /bin/bash tester1
+   68  sudo groupadd developers
+   69  sudo groupadd testers
+   70  sudo usermod -aG developers developer1
+   71  sudo usermod -aG developers developer2
+   72  sudo usermod -aG testers tester1
+   73  sudo mkdir /home/project
+   74  sudo chown root:developers /home/project
+   75  sudo chmod 770 /home/project
+   76  sudo setfacl -m g:testers:rx /home/project
+   77  ls -la /home/project
+   78  sudo ls -la /home/project
+   79  ls
+   80  cd ~
+   81  ls
+   82  sudo find / -type d =iname "*etc*" 2>/dev/null
+   83  sudo find / -type d -iname "*etc*" 2>/dev/null
+   84  cd /etc
+   85  ls
+   86  cd ~
+   87  cd /var/log
+   88  ls
+   89  cd ~
+   90  cd /proc
+   91  ls
+   92  sudo find / -type d -iname "*gitconfig*" 2>/dev/null
+   93  cd ~
+   94  sudo find / -type d -iname "*gitconfig*" 2>/dev/null
+   95  ls
+   96  cd first-devops-project
+   97  sudo find / -type d -iname "*gitconfig*"
+   98  sudo find / -name "*gitconfig*" 2>/dev/null
+   99  du -sh /var/*
+  100  ls
+  101  cd docs
+  102  ls
+  103  echo "Plik gitconfig znajduje sie w /home/vboxuser/.gitconfig\n. W etc znajduj" >> filesystem-notes.md
+  104  echo "Plik gitconfig znajduje sie w /home/vboxuser/.gitconfig\n. W etc znajduj sie rozne pliki konfiguracyjne. W log znajduj" >> filesystem-notes.md
+  105  echo "Plik gitconfig znajduje sie w /home/vboxuser/.gitconfig\n. W etc znajduj sie rozne pliki konfiguracyjne. W log znajduja sie rozne logi systemowe.W katalogu proc znajduja sie pliki dotyczace aktualnych procesow oraz sprzetu" >> filesystem-notes.md
+  106  git status
+  107  git add filesystem-notes.md
+  108  git status
+  109  git commit -m "Dodaj notatke w pliku filesystem.md"
+  110  git log -n 1
