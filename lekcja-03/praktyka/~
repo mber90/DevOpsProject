@@ -1,0 +1,18 @@
+=== 1. Liczba operacji install ===
+1564
+
+=== 2. Pierwsza i ostatnia operacja install ===
+Pierwsza: 2026-08-26 05:27:19
+Ostatnia: 2026-12-23 18:30:41
+
+=== 3. Top 10 pakietów (install) ===
+      1 zstd
+      1 zlib1g
+      1 zip
+      1 zenity-common
+      1 zenity
+      1 yelp-xsl
+      1 yelp
+      1 yaru-theme-sound
+      1 yaru-theme-icon
+      1 yaru-theme-gtk

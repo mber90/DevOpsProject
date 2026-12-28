@@ -1,0 +1,13 @@
+ls: cannot access '/tmp/nie_istnieje_xyz': No such file or directory
+/tmp:
+snap-private-tmp
+systemd-private-423ebccba1514cd9853f30f09e117f3f-ModemManager.service-O7eWih
+systemd-private-423ebccba1514cd9853f30f09e117f3f-chrony.service-zgi48S
+systemd-private-423ebccba1514cd9853f30f09e117f3f-colord.service-q61tfk
+systemd-private-423ebccba1514cd9853f30f09e117f3f-fwupd.service-ZbFrOc
+systemd-private-423ebccba1514cd9853f30f09e117f3f-geoclue.service-ZxYNsD
+systemd-private-423ebccba1514cd9853f30f09e117f3f-polkit.service-rKVA8f
+systemd-private-423ebccba1514cd9853f30f09e117f3f-power-profiles-daemon.service-9WO07W
+systemd-private-423ebccba1514cd9853f30f09e117f3f-switcheroo-control.service-UAim2Z
+systemd-private-423ebccba1514cd9853f30f09e117f3f-systemd-logind.service-2TCzaC
+systemd-private-423ebccba1514cd9853f30f09e117f3f-upower.service-7FCKQi
