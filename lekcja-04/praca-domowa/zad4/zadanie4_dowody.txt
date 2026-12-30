@@ -1,0 +1,28 @@
+=== 1. STATUS USŁUGI ===
+● kurs-bezpieczna.service - Bezpieczna usluga demonstracyjna (Zadanie 4)
+     Loaded: loaded (/etc/systemd/system/kurs-bezpieczna.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-12-30 19:45:03 UTC; 15ms ago
+ Invocation: d3505c9306e842b685d5dec5168d8869
+   Main PID: 4740 (sleep)
+      Tasks: 1 (limit: 6360)
+     Memory: 352K (max: 64M, available: 63.6M, peak: 1.9M)
+        CPU: 8ms
+     CGroup: /system.slice/kurs-bezpieczna.service
+             └─4740 /bin/sleep 3600
+
+Dec 30 19:45:03 ubuntu systemd[1]: Started kurs-bezpieczna.service - Bezpieczna usluga demonstracyjna (Zadanie 4).
+=== 2. WERYFIKACJA UŻYTKOWNIKA (ps -o user) ===
+    PID USER     GROUP    COMMAND         COMMAND
+   4740 kurs-app kurs-app sleep           /bin/sleep 3600
+=== 3. POTWIERDZENIE 4 ZABEZPIECZEŃ (systemctl show) ===
+CPUQuotaPerSecUSec=250ms
+MemoryMax=67108864
+User=kurs-app
+Group=kurs-app
+PrivateTmp=yes
+NoNewPrivileges=yes
+=== 4. DODATKOWA WERYFIKACJA W /proc (NoNewPrivs) ===
+NoNewPrivs:	1
+=== 5. DODATKOWA WERYFIKACJA W /proc (PrivateTmp - osobny mount namespace) ===
+lrwxrwxrwx 1 kurs-app kurs-app 0 Dec 30 19:45 /proc/4740/ns/mnt
+lrwxrwxrwx 1 root root 0 Dec 30 19:22 /proc/1/ns/mnt

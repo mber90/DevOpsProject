@@ -1,0 +1,7 @@
+=== PRZED ZMIANAMI ===
+Wed Dec 30 07:24:06 PM UTC 2026
+Archived and active journals take up 118M in the file system.
+drwxr-sr-x+ 3 root systemd-journal 4096 Dec 16 21:25 /var/log/journal
+#Storage=persistent
+#SystemMaxUse=
+#MaxRetentionSec=0
